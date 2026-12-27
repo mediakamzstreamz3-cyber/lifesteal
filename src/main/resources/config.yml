@@ -1,0 +1,6 @@
+start-hearts: 10
+max-hearts: 20
+# hearts a player comes back with after being revived
+revive-hearts: 5
+# lose a heart when dying to mobs, fall damage, etc.
+lose-heart-on-natural-death: true

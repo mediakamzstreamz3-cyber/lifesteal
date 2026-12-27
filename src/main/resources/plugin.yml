@@ -1,0 +1,16 @@
+name: Lifesteal
+version: '1.0'
+main: me.server.lifesteal.Lifesteal
+api-version: '1.21'
+softdepend: [PlaceholderAPI]
+commands:
+  withdraw:
+    description: Turn hearts into items
+    usage: /withdraw [amount]
+  lifesteal:
+    description: Admin commands
+    usage: /lifesteal <set player amount | revive player>
+    permission: lifesteal.admin
+permissions:
+  lifesteal.admin:
+    default: op
